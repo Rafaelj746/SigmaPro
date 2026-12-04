@@ -1,0 +1,1 @@
+Bibliotecas JUnit 5.10.3 e JUnit Platform 1.10.3, OpenTest4J 1.3.0 e API Guardian 1.1.2, copiadas do cache Maven instalado. Licenças e avisos dos fornecedores constam nos JARs. Incluídas para execução local sem baixar dependências. O JDK 25 não é redistribuído.
